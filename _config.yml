@@ -196,6 +196,7 @@ exclude:
   - _pages/cv.md
   - _pages/dropdown.md
   - _pages/projects.md
+  - _pages/repositories.md
   - _pages/teaching.md
   - _pages/profiles.md
 
@@ -318,6 +319,7 @@ filtered_bibtex_keywords:
     bibtex_show,
     blog,
     code,
+    cofirst,
     google_scholar_id,
     html,
     inspirehep_id,
