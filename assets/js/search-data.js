@@ -16,13 +16,6 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/publications/";
           },
-        },{id: "nav-repositories",
-          title: "repositories",
-          description: "",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/repositories/";
-          },
         },{id: "news-i-was-honored-to-receive-the-outstanding-winner-award-top-0-15-globally-in-the-mathematical-contest-in-modeling-mcm-along-with-the-comap-scholarship-award-4-out-of-27205-teams-3000-per-person-and-the-ams-award-for-details-please-visit-the-official-website-refer-to-2213970",
           title: 'I was honored to receive the Outstanding Winner Award (top 0.15%, globally) in...',
           description: "",
@@ -43,6 +36,12 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "news-i-am-honored-to-have-received-the-national-scholarship",
           title: 'I am honored to have received the National Scholarship.',
+          description: "",
+          section: "News",},{id: "news-our-paper-flexspgemm-adaptive-tiling-and-hybrid-execution-for-spgemm-on-modern-gpus-has-been-accepted-by-ppopp-2027-ccf-a-co-first-author-our-code-has-been-open-sourced-and-is-available-at-https-github-com-aca-lab-flexspgemm",
+          title: 'Our paper “FlexSpGEMM: Adaptive Tiling and Hybrid Execution for SpGEMM on Modern GPUs”...',
+          description: "",
+          section: "News",},{id: "news-our-paper-reforge-rethinking-kv-management-for-efficient-generative-recommendation-serving-has-been-accepted-at-asplos-2027-ccf-a-first-author",
+          title: 'Our paper “REFORGE: Rethinking KV Management for Efficient Generative Recommendation Serving” has been...',
           description: "",
           section: "News",},{
         id: 'social-email',
